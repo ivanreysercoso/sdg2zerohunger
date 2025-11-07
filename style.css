@@ -1,0 +1,149 @@
+        :root {
+            --color-darkorange: #341C02;
+            --color-medium: #654321;
+            --color-cyan: #22d3ee;
+            --color-orange: #DAA520;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--color-darkorange);
+            color: white;
+            min-height: 100vh;
+            font-family: sans-serif;
+            line-height: 1.5;
+        }
+
+        .ivan1 {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background-color: var(--color-medium);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(4px);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--color-orange);
+        }
+        .navbar-links a {
+            color: #ffffff;
+            transition: color 0.3s;
+            margin-left: 1rem;
+        }
+        .navbar-links a:hover {
+            color: var(--color-orange);
+        }
+        .home-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+            background-size: cover;
+            background-position: center;
+            background-image: url('https://www.embracerelief.org/wp-content/uploads/2024/04/zero-hunger-1.jpg');
+        }
+        .home-card {
+            background-color: rgba(0, 0, 0, 0.7);
+            max-width: 48rem;
+            border: 4px solid #DAA520;;
+        }
+        .home-card h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+            color: #DAA520;
+        }
+        .home-card p {
+            font-size: 1.25rem;
+            color: #ffffff;
+            margin-bottom: 2rem;
+        }
+        .importance-section {
+            padding-top: 4rem;
+            padding-bottom: 6rem;
+        }
+        .importance-section h2 {
+            font-size: 2.25rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--color-orange);
+        }
+        .importance-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        @media (min-width: 768px) {
+            .importance-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .importance-card {
+            background-color: var(--color-medium);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s;
+            border-left: 4px solid var(--color-orange);
+        }
+        .importance-card:hover {
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+        }
+        .importance-card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .importance-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .importance-card p {
+            color: #ffffff;
+        }
+
+        .secondary-challenges {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+            text-align: center;
+        }
+        .secondary-challenges-card {
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+            max-width: 56rem;
+            margin: 0 auto;
+            border: 4px solid var(--color-orange);
+        }
+        .secondary-challenges-card h2 {
+            font-size: 1.875rem;
+            font-weight: bold;
+            margin-bottom: 1rem;    
+        }
+        .secondary-challenges-card p {
+            font-size: 1.125rem;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+        }
